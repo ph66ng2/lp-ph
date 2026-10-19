@@ -1,6 +1,6 @@
 {
   "captureMode": "static-github-api-snapshot",
-  "capturedAt": "2026-10-16T04:54:49+00:00",
+  "capturedAt": "2026-10-19T17:43:22+00:00",
   "repositories": [
     {
       "owner": "ph66ng2",
@@ -13,7 +13,7 @@
       "commit": "cc4f43e691d5c0810e86c5e32e5733d0aed795d7",
       "commitAt": "2026-10-09T11:48:24Z",
       "fileBlobSha": "abfa845850f2514e73a9313164f39f397e281825",
-      "capturedAt": "2026-10-16T04:54:49+00:00",
+      "capturedAt": "2026-10-19T17:43:22+00:00",
       "changes": {
         "comparedToPreviousCapture": true,
         "addedIds": [],
@@ -6800,7 +6800,7 @@
         ]
       },
       "readError": "HTTP Error 404: Not Found",
-      "lastAttemptAt": "2026-10-16T04:54:49+00:00"
+      "lastAttemptAt": "2026-10-19T17:43:22+00:00"
     },
     {
       "owner": "ph66ng2",
@@ -6810,10 +6810,10 @@
       "readStatus": "ok",
       "visibility": "public",
       "defaultBranch": "main",
-      "commit": "4a149468d2c4e72784a4c1f7c56a2c1e92a85e55",
-      "commitAt": "2026-10-16T02:35:39Z",
-      "fileBlobSha": "2648d78ab58bc0f3b2c7804e8ef17451cc96557a",
-      "capturedAt": "2026-10-16T04:54:49+00:00",
+      "commit": "03f68162f3359d88cbdd48db1981267dd200e87f",
+      "commitAt": "2026-10-19T13:02:14Z",
+      "fileBlobSha": "602ed97f6fc8fa2d40a2b1964ada540ea66f1529",
+      "capturedAt": "2026-10-19T17:43:22+00:00",
       "changes": {
         "comparedToPreviousCapture": true,
         "addedIds": [],
@@ -6821,7 +6821,7 @@
         "removedImpacts": [],
         "titleChanges": []
       },
-      "sourceUrl": "https://github.com/ph66ng2/AutoPlatform/blob/4a149468d2c4e72784a4c1f7c56a2c1e92a85e55/.workflow/workflow.json",
+      "sourceUrl": "https://github.com/ph66ng2/AutoPlatform/blob/03f68162f3359d88cbdd48db1981267dd200e87f/.workflow/workflow.json",
       "workflow": {
         "project": "AutoPlatform — backend Fiscal e depois Financeiro do AutoOS",
         "roadmap": {
@@ -7624,7 +7624,7 @@
             "title": "Receber matriz fiscal validada pela contabilidade",
             "status": "ready",
             "blockedBy": [],
-            "context": "Município, regime, CNAEs, CFOPs, NCMs, CST/CSOSN e retenções precisam de validação BMITAG. A inspeção de leitura do Gerencie Aqui em 2026-10-08 encontrou OS com totais separados, NF-e em produção e cadastro de manutenção com peça marcado como Produto e NCM provisório; não encontrou NFS-e nos períodos consultados nem comprovou vínculo OS-documento. O responsável informou em 2026-10-14 que todas as OS de serviço do piloto cobram apenas mão de obra e, quando há troca, usam peças do cliente; confirmou também que a orientação escrita de NFS-e única para a OS 63 veio da contabilidade. Evidências e lacunas em docs/fiscal/AP-FISC-ACCOUNTING-EXT-001-gerencie-aqui.md.",
+            "context": "Município, regime, CNAEs, CFOPs, NCMs, CST/CSOSN e retenções precisam de validação BMITAG. A inspeção de leitura do Gerencie Aqui em 2026-10-08 encontrou OS com totais separados, NF-e em produção e cadastro de manutenção com peça marcado como Produto e NCM provisório; não encontrou NFS-e nos períodos consultados nem comprovou vínculo OS-documento. O responsável informou em 2026-10-14 que todas as OS de serviço do piloto cobram apenas mão de obra e, quando há troca, usam peças do cliente; confirmou também que a orientação escrita de NFS-e única para a OS 63 veio da contabilidade. Em 2026-10-15 escolheu 14.02 como referência operacional após conferir uma NFS-e anterior. Em 2026-10-18 apresentou texto contábil de 14.02 para diagnóstico e orientação, sem conserto/manutenção ou fornecimento de peças; depois afirmou que a contabilidade também confirmou 14.02 para a OS 63, descrita antes como manutenção/reparo com peças do cliente. A orientação escrita anterior para essa OS citou 14.01 em princípio. Falta fundamento atualizado que concilie esses fatos e códigos, além dos demais campos da matriz, antes da emissão. Evidências e lacunas em docs/fiscal/AP-FISC-ACCOUNTING-EXT-001-gerencie-aqui.md.",
             "objective": "Registrar decisões contábeis que condicionam configuração e providers fiscais.",
             "scope": [
               "Receber matriz assinada/revisada.",
@@ -7675,7 +7675,7 @@
           {
             "id": "AP-FISC-CORE-001",
             "title": "Criar núcleo fiscal provider-neutral",
-            "status": "review",
+            "status": "merged",
             "blockedBy": [
               "AP-CONTRACT-002"
             ],
