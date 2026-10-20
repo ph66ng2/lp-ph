@@ -1,6 +1,6 @@
 {
   "captureMode": "static-github-api-snapshot",
-  "capturedAt": "2026-10-19T22:16:31+00:00",
+  "capturedAt": "2026-10-20T16:49:44+00:00",
   "repositories": [
     {
       "owner": "ph66ng2",
@@ -13,7 +13,7 @@
       "commit": "cc4f43e691d5c0810e86c5e32e5733d0aed795d7",
       "commitAt": "2026-10-09T11:48:24Z",
       "fileBlobSha": "abfa845850f2514e73a9313164f39f397e281825",
-      "capturedAt": "2026-10-19T22:16:31+00:00",
+      "capturedAt": "2026-10-20T16:49:44+00:00",
       "changes": {
         "comparedToPreviousCapture": true,
         "addedIds": [],
@@ -6800,7 +6800,7 @@
         ]
       },
       "readError": "HTTP Error 404: Not Found",
-      "lastAttemptAt": "2026-10-19T22:16:31+00:00"
+      "lastAttemptAt": "2026-10-20T16:49:44+00:00"
     },
     {
       "owner": "ph66ng2",
@@ -6810,10 +6810,10 @@
       "readStatus": "ok",
       "visibility": "public",
       "defaultBranch": "main",
-      "commit": "2a97e0902b25223e459e2fb7e48495490e0eaaa9",
-      "commitAt": "2026-10-19T21:08:33Z",
-      "fileBlobSha": "34df6b0920f8f517dd0d5c4e6b34c77338397d44",
-      "capturedAt": "2026-10-19T22:16:31+00:00",
+      "commit": "9b4a6c429e98aaabf1a7cc5da432d0d1cd5f5c11",
+      "commitAt": "2026-10-20T13:21:17Z",
+      "fileBlobSha": "4a2684f7b07c1e6885e21dd709cb12b88210100c",
+      "capturedAt": "2026-10-20T16:49:44+00:00",
       "changes": {
         "comparedToPreviousCapture": true,
         "addedIds": [],
@@ -6821,7 +6821,7 @@
         "removedImpacts": [],
         "titleChanges": []
       },
-      "sourceUrl": "https://github.com/ph66ng2/AutoPlatform/blob/2a97e0902b25223e459e2fb7e48495490e0eaaa9/.workflow/workflow.json",
+      "sourceUrl": "https://github.com/ph66ng2/AutoPlatform/blob/9b4a6c429e98aaabf1a7cc5da432d0d1cd5f5c11/.workflow/workflow.json",
       "workflow": {
         "project": "AutoPlatform — backend Fiscal e depois Financeiro do AutoOS",
         "roadmap": {
@@ -8284,7 +8284,7 @@
           {
             "id": "AP-INTEGRATION-GATE-001",
             "title": "Homologar Produto em Sincronia no AutoPlatform",
-            "status": "ready",
+            "status": "merged",
             "blockedBy": [
               "AP-INTEGRATION-001",
               "AP-INV-001"
