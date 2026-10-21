@@ -1,6 +1,6 @@
 {
   "captureMode": "static-github-api-snapshot",
-  "capturedAt": "2026-10-20T16:49:44+00:00",
+  "capturedAt": "2026-10-21T18:13:42+00:00",
   "repositories": [
     {
       "owner": "ph66ng2",
@@ -10,10 +10,10 @@
       "readStatus": "ok",
       "visibility": "public",
       "defaultBranch": "master",
-      "commit": "cc4f43e691d5c0810e86c5e32e5733d0aed795d7",
-      "commitAt": "2026-10-09T11:48:24Z",
-      "fileBlobSha": "abfa845850f2514e73a9313164f39f397e281825",
-      "capturedAt": "2026-10-20T16:49:44+00:00",
+      "commit": "005a29898f6c9471d9c66ea348a1c78a3236696b",
+      "commitAt": "2026-10-21T14:11:00Z",
+      "fileBlobSha": "b6b2b477e526d6227313aa1f9ae6e62e09e52e53",
+      "capturedAt": "2026-10-21T18:13:42+00:00",
       "changes": {
         "comparedToPreviousCapture": true,
         "addedIds": [],
@@ -21,7 +21,7 @@
         "removedImpacts": [],
         "titleChanges": []
       },
-      "sourceUrl": "https://github.com/ph66ng2/AutoOs/blob/cc4f43e691d5c0810e86c5e32e5733d0aed795d7/.workflow/workflow.json",
+      "sourceUrl": "https://github.com/ph66ng2/AutoOs/blob/005a29898f6c9471d9c66ea348a1c78a3236696b/.workflow/workflow.json",
       "workflow": {
         "project": "AutoOS — operação interna BMITAG e Fiscal PROD",
         "roadmap": {
@@ -107,20 +107,22 @@
           }
         },
         "baseBranch": "origin/feature",
-        "promotionTarget": "origin/master",
+        "targetBranch": "origin/feature",
+        "internalBaseBranch": "origin/master",
+        "branchFlow": "Tickets sem baseBranch próprio são da linha SaaS: partem de origin/feature e o PR vai para feature. Tickets do produto interno BMITAG declaram baseBranch origin/master: partem de origin/master e o PR vai para master. master é integrada na feature toda semana; feature não é mesclada na master antes da virada para o SaaS.",
         "architectureDecisions": [
           "Uma base de código AutoOS mantém operação interna e build SaaS desktop explícito; o desktop SaaS permanece Online.",
           "O desktop SaaS usa Supabase Auth e RLS sem PowerSync; nenhum segredo privilegiado entra no cliente.",
           "PowerSync é reservado ao futuro AutoOS Field/mobile e não integra o runtime Tauri desktop nem um plano desktop Offline.",
           "Assinatura e capacidades são autoritativas no servidor; flags locais servem apenas como cache temporário.",
           "O provedor de cobrança será decidido em AO-SUB-001 e não fica implicitamente fixado como Stripe.",
-          "Toda worktree parte exclusivamente de origin/feature; master só recebe promoção humana após validação e representa a linha usada em produção.",
-          "A master é a linha produtiva BMITAG; promoção a partir de feature requer validação e decisão humana.",
-          "Cada usuário SaaS autentica individualmente no Supabase Auth e recebe vínculo ativo de empresa e perfil definido server-side; convites substituem o antigo modelo de único administrador.",
+          "Duas linhas: master é o AutoOS interno em produção na BMITAG e feature é o AutoOS SaaS. Trabalho do interno parte de origin/master com PR para master; trabalho só do SaaS parte de origin/feature com PR para feature.",
+          "master é integrada na feature toda semana, ocultando no build SaaS o que ainda não foi portado; feature não é mesclada na master antes da virada, que acontece quando o interno emitir nota fiscal de uma OS real.",
+          "Identidade SaaS por dispositivo: o administrador da empresa faz login uma vez por máquina para autorizá-la, e a máquina recebe credencial própria e restrita à empresa; a sessão do administrador não fica na máquina.",
           "Funcionários usam perfis UUID autoritativos na nuvem e PIN local por dispositivo; o PIN nunca autentica no Supabase, escolhe tenant ou concede capacidade cloud.",
           "A sessão Supabase é mantida no keyring e renovada automaticamente; senha, service_role, senha PostgreSQL e credenciais internas nunca são persistidas ou distribuídas no cliente.",
           "O build SaaS é explícito e não selecionável pelo usuário; nesse modo o AutoOS não inicializa o PostgreSQL legado nem exibe configuração de banco.",
-          "Identidade cloud individual e autorização sensível são resolvidas no servidor por sessão ativa, empresa e perfil; PIN local não concede permissão cloud."
+          "Autorização sensível (financeiro, equipe, dispositivos) exige reautenticação do administrador no servidor; o servidor audita dispositivo e perfil declarado e o administrador pode revogar um dispositivo. PIN local não concede permissão cloud."
         ],
         "ticketTestProtocol": {
           "requiredForNewOrModifiedTickets": true,
@@ -3809,8 +3811,9 @@
           },
           {
             "id": "AO-SUITE-002",
+            "baseBranch": "origin/master",
             "title": "Produzir FatoComercial v2 imutável a partir da OS",
-            "status": "blocked",
+            "status": "ready",
             "blockedBy": [
               "AO-SUITE-001"
             ],
@@ -3836,6 +3839,7 @@
             "testInstructions": {
               "prerequisites": [
                 "Usar a branch e worktree do ticket, criada a partir da branch principal indicada no workflow.",
+                "Consultar o ADR 0001 aceito na origin/feature; a origin/master de partida ainda não contém esse documento.",
                 "Usar fixtures sintéticas e serviços falsos; não inserir dados ou credenciais BMITAG em testes automatizados."
               ],
               "steps": [
@@ -3875,6 +3879,7 @@
           },
           {
             "id": "AO-FISC-001",
+            "baseBranch": "origin/master",
             "title": "Criar fila Pronto para Faturar da OS",
             "status": "ready",
             "blockedBy": [
@@ -3929,6 +3934,7 @@
           },
           {
             "id": "AO-FISC-002",
+            "baseBranch": "origin/master",
             "title": "Criar revisão e confirmação fiscal humana",
             "status": "ready",
             "blockedBy": [
@@ -3986,6 +3992,7 @@
           },
           {
             "id": "AO-FISC-003",
+            "baseBranch": "origin/master",
             "title": "Integrar AutoOS à API fiscal do AutoPlatform",
             "status": "ready",
             "blockedBy": [
@@ -4051,6 +4058,7 @@
           },
           {
             "id": "AO-FISC-004",
+            "baseBranch": "origin/master",
             "title": "Mostrar status e rejeições fiscais corrigíveis",
             "status": "ready",
             "blockedBy": [
@@ -4106,6 +4114,7 @@
           },
           {
             "id": "AO-FISC-005",
+            "baseBranch": "origin/master",
             "title": "Disponibilizar XML e documentos auxiliares fiscais",
             "status": "ready",
             "blockedBy": [
@@ -4161,6 +4170,7 @@
           },
           {
             "id": "AO-FISC-006",
+            "baseBranch": "origin/master",
             "title": "Vincular emissão e histórico fiscal à OS",
             "status": "ready",
             "blockedBy": [
@@ -4216,6 +4226,7 @@
           },
           {
             "id": "AO-FISC-GATE-001",
+            "baseBranch": "origin/master",
             "title": "Homologar jornada OS até documentos fiscais",
             "status": "blocked",
             "blockedBy": [
@@ -6800,7 +6811,7 @@
         ]
       },
       "readError": "HTTP Error 404: Not Found",
-      "lastAttemptAt": "2026-10-20T16:49:44+00:00"
+      "lastAttemptAt": "2026-10-21T18:13:42+00:00"
     },
     {
       "owner": "ph66ng2",
@@ -6813,7 +6824,7 @@
       "commit": "9b4a6c429e98aaabf1a7cc5da432d0d1cd5f5c11",
       "commitAt": "2026-10-20T13:21:17Z",
       "fileBlobSha": "4a2684f7b07c1e6885e21dd709cb12b88210100c",
-      "capturedAt": "2026-10-20T16:49:44+00:00",
+      "capturedAt": "2026-10-21T18:13:42+00:00",
       "changes": {
         "comparedToPreviousCapture": true,
         "addedIds": [],
