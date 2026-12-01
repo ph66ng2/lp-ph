@@ -7,6 +7,7 @@
             navAbout: "Sobre",
             navSkills: "Habilidades",
             navProjects: "Projetos",
+            navResume: "Currículo",
             navContact: "Contato",
             langToggleLabel: "Mudar idioma",
             navToggleLabel: "Menu",
@@ -15,6 +16,7 @@
             heroRole: "Junior em React Native, TypeScript e React",
             heroPitch: "Sistemas internos em React e TypeScript e fluxos mobile de campo (ZPL, Bluetooth, persistência). Busco vaga junior em React Native.",
             heroPrimaryCta: "Fale comigo",
+            heroResume: "Ver currículo",
             heroProjects: "Ver Projetos",
 
             aboutTitle: "Como eu gero valor",
@@ -63,16 +65,24 @@
             contactText: "Se você procura alguém para transformar processo manual em produto digital, podemos conversar.",
             contactAvailability: "Buscando vaga junior em React Native. Aberto a projetos com TypeScript e React.",
             contactEmail: "Enviar email",
+            contactResume: "Currículo",
             contactGitHub: "GitHub",
             contactLinkedIn: "LinkedIn",
 
-            footerText: "Paulo Medeiros | React Native & TypeScript"
+            footerText: "Paulo Medeiros | React Native & TypeScript",
+
+            cvDownload: "Baixar PDF",
+            cvEducation: "Educação",
+            cvExperience: "Experiência",
+            cvProjects: "Projetos",
+            cvSkills: "Habilidades"
         },
         en: {
             navHome: "Home",
             navAbout: "About",
             navSkills: "Skills",
             navProjects: "Projects",
+            navResume: "Resume",
             navContact: "Contact",
             langToggleLabel: "Change language",
             navToggleLabel: "Menu",
@@ -81,6 +91,7 @@
             heroRole: "Junior developer — React Native, TypeScript and React",
             heroPitch: "Internal systems in React and TypeScript, plus field mobile flows (ZPL, Bluetooth, persistence). Looking for a junior React Native role.",
             heroPrimaryCta: "Discuss a project",
+            heroResume: "View resume",
             heroProjects: "View case studies",
 
             aboutTitle: "How I create value",
@@ -129,10 +140,17 @@
             contactText: "If you need someone to turn manual processes into digital products, we should talk.",
             contactAvailability: "Looking for a junior React Native role. Open to TypeScript and React projects.",
             contactEmail: "Send email",
+            contactResume: "Resume",
             contactGitHub: "GitHub",
             contactLinkedIn: "LinkedIn",
 
-            footerText: "Paulo Medeiros | React Native & TypeScript"
+            footerText: "Paulo Medeiros | React Native & TypeScript",
+
+            cvDownload: "Download PDF",
+            cvEducation: "Education",
+            cvExperience: "Experience",
+            cvProjects: "Projects",
+            cvSkills: "Skills"
         }
     };
 
@@ -148,7 +166,7 @@
     var footerOverlay = document.getElementById("footerOverlay");
     var allNavAnchors = document.querySelectorAll(".nav-links a");
     var fadeElements = document.querySelectorAll(
-        ".hero-content, .about-content, .about-kpi, .section-title, .section-intro, .skill-card, .project-card, .contact-panel"
+        ".hero-content, .about-content, .about-kpi, .section-title, .section-intro, .skill-card, .project-card, .contact-panel, .cv-panel"
     );
     var langToggle = document.getElementById("langToggle");
     var langToggleText = document.getElementById("langToggleText");
@@ -188,6 +206,12 @@
     }
 
     function getInitialLanguage() {
+        var params = new URLSearchParams(window.location.search);
+        var queryLang = params.get("lang");
+        if (queryLang === "pt" || queryLang === "en") {
+            return queryLang;
+        }
+
         var savedLang = localStorage.getItem("portfolio-lang");
         if (savedLang === "pt" || savedLang === "en") {
             return savedLang;

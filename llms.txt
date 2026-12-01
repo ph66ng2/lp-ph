@@ -1,0 +1,58 @@
+# Paulo Medeiros
+
+> Desenvolvedor Mobile Júnior | React Native · TypeScript · React. Salvador, BA.
+
+- Site: https://phmedeiros.dev/
+- Currículo (HTML): https://phmedeiros.dev/curriculo/
+- Currículo (PDF): https://phmedeiros.dev/curriculo/paulo-medeiros-curriculo.pdf
+- GitHub: https://github.com/ph66ng2
+- LinkedIn: https://www.linkedin.com/in/phmedeiros0629/
+- Email: pmedeiros0629@gmail.com
+
+## Educação
+
+Universidade Católica do Salvador (UCSAL) — Salvador, BA
+Tecnólogo em Análise e Desenvolvimento de Sistemas · Fev. 2024 – Previsão: 1º sem. 2027
+
+SENAI Dendezeiros — Salvador, BA
+Técnico em Análise e Desenvolvimento de Sistemas · Concluído em jul. 2025
+
+## Experiência
+
+BMI TAG — Salvador, BA
+Estagiário de Desenvolvimento · Ago. 2025 – Presente
+- Desenvolvo individualmente soluções internas para operações técnicas, com aplicações desktop, mobile e automações.
+- Construí o AutoOS, sistema de gestão técnica e estoque com React, TypeScript, Tauri, Rust, PostgreSQL/SQLx, testes e CI.
+- Desenvolvo o AutoBO para importação de NF-e e preparação de cobranças, usando React, TypeScript, Rust e PostgreSQL.
+
+BMI CODE — Salvador, BA
+Assistente Técnico (estágio) · Jun. 2023 – Jun. 2024
+- Instalei, configurei e mantive impressoras Zebra e sistemas utilizados nas operações técnicas.
+- Prestei suporte presencial e remoto a hardware, software, sistemas operacionais e redes, diagnosticando e resolvendo incidentes.
+
+## Projetos
+
+AutoOS — Projeto profissional interno
+Aplicação desktop de gestão técnica e estoque · React, TypeScript, Tauri, Rust e PostgreSQL
+- Desenvolvi ponta a ponta recursos de clientes, equipamentos, estoque, recebimento técnico, permissões, auditoria e backup/restore.
+- Implementei integração frontend-backend via Tauri, migrações PostgreSQL, testes e pipeline de CI.
+- https://github.com/ph66ng2/AutoOs
+
+Zebra Pocket Lite — Projeto profissional interno
+Aplicativo mobile para impressão Zebra · Flutter, Dart, TCP/IP, Bluetooth e SQLite
+- Desenvolvi preenchimento de templates e envio de comandos ZPL por TCP/IP e Bluetooth clássico.
+- Implementei diagnóstico de conexão, persistência local, armazenamento seguro, testes automatizados e CI.
+- https://github.com/ph66ng2/ZplTemplatePrinter
+
+PAAEJA — Projeto de TCC em grupo
+Web Developer · HTML, CSS, JavaScript, Node.js, Express e SQL
+- Desenvolvi e integrei telas responsivas de trilhas, conteúdos, login, perfil, loja e progresso para uma plataforma educacional gamificada.
+- Trabalhei na integração front-end/back-end, sessões e recursos de progresso, questionários, moedas e avatares.
+- https://github.com/ph66ng2/PAAEJArender
+
+## Habilidades
+
+- Desenvolvimento: TypeScript, JavaScript, Java, Python, Dart, Rust, SQL, React, React Native, Flutter, Node.js/Express, Tauri.
+- Dados e qualidade: PostgreSQL, MySQL, SQLite, Git/GitHub, Docker, GitHub Actions, Vitest, Playwright e pytest.
+- Ambiente: Linux/Fedora, Bash, terminal e Windows.
+- Idiomas: Português (Nativo) e Inglês (Avançado).

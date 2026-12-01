@@ -1,10 +1,14 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" translate="no">
 <head>
     <meta charset="UTF-8">
+    <meta name="google" content="notranslate">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" href="assets/iconeSite.svg" type="image/x-icon">
-    <title>ph.dev</title>
+    <title>Paulo Medeiros — ph.dev</title>
+    <meta name="description" content="Currículo e portfólio de Paulo Medeiros, desenvolvedor mobile júnior em React Native, TypeScript e React. Salvador, BA.">
+    <link rel="canonical" href="https://phmedeiros.dev/">
+    <link rel="alternate" type="application/pdf" href="/curriculo/paulo-medeiros-curriculo.pdf" title="Currículo de Paulo Medeiros">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -12,16 +16,45 @@
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="style/style.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Paulo Medeiros",
+      "url": "https://phmedeiros.dev/",
+      "jobTitle": "Desenvolvedor Mobile Júnior",
+      "description": "Junior em React Native, TypeScript e React. Sistemas internos em React e TypeScript e fluxos mobile de campo (ZPL, Bluetooth, persistência).",
+      "email": "mailto:pmedeiros0629@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Salvador",
+        "addressRegion": "BA",
+        "addressCountry": "BR"
+      },
+      "sameAs": [
+        "https://github.com/ph66ng2",
+        "https://www.linkedin.com/in/phmedeiros0629/"
+      ],
+      "alumniOf": [
+        {"@type": "CollegeOrUniversity", "name": "Universidade Católica do Salvador (UCSAL)"},
+        {"@type": "EducationalOrganization", "name": "SENAI Dendezeiros"}
+      ],
+      "worksFor": {"@type": "Organization", "name": "BMI TAG"},
+      "knowsAbout": ["React Native", "TypeScript", "React", "Tauri", "Rust", "PostgreSQL", "Java", "Kotlin"],
+      "mainEntityOfPage": "https://phmedeiros.dev/curriculo/"
+    }
+    </script>
 </head>
 <body>
 
     <nav class="navbar" id="navbar">
-        <div class="nav-brand">paulo.medeiros</div>
+        <a class="nav-brand" href="/">paulo.medeiros</a>
         <ul class="nav-links" id="mainNavLinks">
             <li><a href="#hero" data-i18n="navHome">Início</a></li>
             <li><a href="#about" data-i18n="navAbout">Sobre</a></li>
             <li><a href="#skills" data-i18n="navSkills">Habilidades</a></li>
             <li><a href="#projects" data-i18n="navProjects">Projetos</a></li>
+            <li><a href="/curriculo/" data-i18n="navResume">Currículo</a></li>
             <li><a href="#contact" data-i18n="navContact">Contato</a></li>
         </ul>
         <button class="lang-toggle" id="langToggle" aria-label="Mudar idioma" data-i18n-aria-label="langToggleLabel">
@@ -54,6 +87,7 @@
                 </div>
                 <div class="hero-actions">
                     <a href="#contact" class="hero-cta hero-cta-primary" data-i18n="heroPrimaryCta">Fale comigo</a>
+                    <a href="/curriculo/" class="hero-cta hero-cta-secondary" data-i18n="heroResume">Ver currículo</a>
                     <a href="#projects" class="hero-cta hero-cta-secondary" data-i18n="heroProjects">Ver Projetos</a>
                 </div>
             </div>
@@ -279,7 +313,8 @@
                     Buscando vaga junior em React Native. Aberto a projetos com TypeScript e React.
                 </p>
                 <div class="contact-links">
-                    <a href="mailto:seuemail@email.com" class="contact-btn contact-btn-primary" data-i18n="contactEmail">Enviar email</a>
+                    <a href="mailto:pmedeiros0629@gmail.com" class="contact-btn contact-btn-primary" data-i18n="contactEmail">Enviar email</a>
+                    <a href="/curriculo/" class="contact-btn" data-i18n="contactResume">Currículo</a>
                     <a href="https://github.com/ph66ng2" target="_blank" rel="noreferrer" class="contact-btn" data-i18n="contactGitHub">GitHub</a>
                     <a href="https://www.linkedin.com/in/phmedeiros0629/" target="_blank" rel="noreferrer" class="contact-btn" data-i18n="contactLinkedIn">LinkedIn</a>
                 </div>
